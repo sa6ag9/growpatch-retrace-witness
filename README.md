@@ -19,7 +19,9 @@ paired intervals include zero, so generalization is not claimed. Automatic
 whole-chart selection failed its criterion and is not recommended. No newly
 read text or external adoption is claimed.
 
-Source is private at entry; organizer access via form contact; will release
-under MIT to accept an award. Data: EduceLab-Scrolls dataset. We acknowledge
+Source is published in this repository under MIT (see
+`scripts/growpatch-retrace/`, the corrected source exactly as reviewed in
+ScrollPrize/villa PR #3137), for the separate linked-tool route the villa
+review recommended. Data: EduceLab-Scrolls dataset. We acknowledge
 Udeme Ekanem's published GrowPatch controls and scoring work, and the
 contributors who created the archived surfaces and annotations.
